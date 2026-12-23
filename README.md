@@ -1,1 +1,1 @@
-# Project_2_Advanced_Calculator
+# A Python-based desktop application featuring scientific and utility calculators using Tkinter
